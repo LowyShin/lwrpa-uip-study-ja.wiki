@@ -1,8 +1,8 @@
 ## RPA Works
 
-* UiPath(Ko)
+* UiPath Study (Ko)
   * https://github.com/LowyShin/lwrpa-uip-study/wiki
-* UiPath(Ja)
+* UiPath Study (Ja)
   * https://github.com/LowyShin/lwrpa-uipathstudy/wiki
 
 ----
