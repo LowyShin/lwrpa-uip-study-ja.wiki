@@ -1,3 +1,4 @@
 * [[Home]]
 * [[Recorder]]
 * [[Selector]]
+* [[Tips]]
