@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Recorder]]
 * [[Selector]]
+* [[DataTable]]
 * [[Tips]]
