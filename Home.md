@@ -1,4 +1,4 @@
-# Introduce UiPath
+## Introduce UiPath
 
 * https://www.youtube.com/watch?v=lgiChrgzzoU
 
@@ -20,6 +20,7 @@ UiPathはMSに依存性が高いため(MS社がサポートしてくれない限
 Community Editionは無料なので何台でもインストールできます。SaaSで提供しているOrchestratorを利用すると遠隔でRobotを管理することができますが、2台まで無料で管理できます。
 
 ## Mac
+
 Macを利用した場合には仮想マシンを作ってWindowsを入れてUiPathを稼働してもいいかと思います。そもそもUiPathはGUIで動くのが多いのでパソコンをいじりながらUiPathを動かすためにはVMの方がおすすめです。
 
 MacからVirtual Boxをインストールする
@@ -29,7 +30,7 @@ MacからVirtual Boxをインストールする
 もしRobotサービスが起動しない場合にはパソコンのスペックが足りないためだと思います。UiPathはかなりハイスペックを要求するため十分スペック高いパソコンで動かしてください。推奨スペックは公式ではないですが、最低Core i5以上、メモリ８GB以上をお勧めします。
 テストとしてはCore i3の2GBで動いたことはありますが、メーカーとインストールされたソフト状況によってはRobotサービスが止まったりします。
 
-### 言語
+## 言語
 
 言語の選択はプロジェクトを作成するとき決めることができます。自分の好きな言語を選択してください。しかし最初から開発経験がない人々を想定して作ったのでVBのケースが多いです。
 
@@ -38,7 +39,13 @@ MacからVirtual Boxをインストールする
 * C#
   * C#になれてる方はこれを選択してください。以外にドキュメントがないためMSDNに依存するしかありません。
 
-# Download
+## Package
+
+UiPathはnode.jsと同じにプロジェクト単位でパッケージを管理しています。
+なのでPackageのバージョンが異なるソースだとしても1台で開発ができ、問題があっても1つのプロジェクトだけ影響を受けるのでもし何かあったとしてもそのプロジェクトだけ再構築して新しくパッケージを入れれば解決できます。
+node.jsもプロジェクトルートのjsonに使うパッケージが定義されているようにUiPathもプロジェクトルートのproject.jsonに使っているパッケージのバージョンが記載されているので文書作業の際に参考すればいいと思います。
+
+## Download
 
 * https://www.uipath.com/platform-trial
   * Choose free trial, and register, then you can download on left menu
