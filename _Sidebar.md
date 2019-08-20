@@ -1,6 +1,10 @@
 * [[Home]]
-* [[Recorder]]
-* [[Selector]]
-* [[DataTable]]
 * [[ロボット秘書]]
+* Feature
+  * [[State Machine]]
+  * [[Flow Chart]]
+  * [[Recorder]]
+  * [[Selector]]
+  * [[DataTable]]
 * [[Tips]]
+  * [[フロー図]]
