@@ -11,3 +11,4 @@
   * [[SSH Connector]]
   * [[GoogleSpreadSheet]]
   * [[MySQLConnector]]
+  * [[IMAP]]
