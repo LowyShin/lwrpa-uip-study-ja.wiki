@@ -1,0 +1,8 @@
+Textを入力する方法はType intoというActivityを使います。
+もし矢印キーなどのHotKeyを使う場合にはHot Key Activityがあるのでそれを利用してもいいですが、Type into activityに入れ込むこともできます。
+
+一般的にEnterキーの入力問題が多いですが、
+UiPath(Microsoft workflow)の仕様でキーの入力が遅いため最後Enterがあるのに入力前次のActivityに飛ばされるケースが多いです。
+
+いつもそうわけではないため
+この問題を解決するにはType intoの次にDelay activityを置いて時間を置くか Enter 代わりにマウスでクリックなどを入れるのもいいと思います。
