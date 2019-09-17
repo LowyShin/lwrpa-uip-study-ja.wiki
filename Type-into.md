@@ -6,3 +6,7 @@ UiPath(Microsoft workflow)の仕様でキーの入力が遅いため最後Enter�
 
 いつもそうわけではないため
 この問題を解決するにはType intoの次にDelay activityを置いて時間を置くか Enter 代わりにマウスでクリックなどを入れるのもいいと思います。
+
+Type into activityには「入力前クリック」(click before type)というpropertyがあるが、これは入力したいSelectorの真ん中を押すため大きいTextboxの場合下に書きたいのに真ん中が押されて文字が挟まるケースがあります。
+
+この場合矢印又はPage downを利用するか、逆にクリックせずに入力するなどの場合に合わせる工夫が必要です。
