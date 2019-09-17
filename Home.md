@@ -19,6 +19,14 @@ UiPathはMSに依存性が高いため(MS社がサポートしてくれない限
 
 Community Editionは無料なので何台でもインストールできます。SaaSで提供しているOrchestratorを利用すると遠隔でRobotを管理することができますが、2台まで無料で管理できます。
 
+## UiPath Academy
+
+UiPathを最初に入門するにはUiPathアカデミーというサイトをお薦めします。
+
+https://www.uipath.com/ja/rpa/academy
+
+コースを踏まえ簡単なレベルテストを通過するとUiPath経験が認められ仕事にも使えるようです。
+
 ## Mac
 
 Macを利用した場合には仮想マシンを作ってWindowsを入れてUiPathを稼働してもいいかと思います。そもそもUiPathはGUIで動くのが多いのでパソコンをいじりながらUiPathを動かすためにはVMの方がおすすめです。
@@ -49,4 +57,3 @@ node.jsもプロジェクトルートのjsonに使うパッケージが定義さ
 
 * https://www.uipath.com/platform-trial
   * Choose free trial, and register, then you can download on left menu
-
