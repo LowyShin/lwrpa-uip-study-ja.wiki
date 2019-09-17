@@ -12,3 +12,4 @@
   * [[GoogleSpreadSheet]]
   * [[MySQLConnector]]
   * [[IMAP]]
+  * [[Type into]]
