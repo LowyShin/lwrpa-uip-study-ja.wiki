@@ -6,6 +6,8 @@ DataTableはUiPath上のメモリにDatabaseのTableみたいに格納してデ�
 
 ## 読み取り(読み込み)
 
+## 行数
+http://zawanii.com/uipath-datatable-rows-count/
 
 ## Excel出力
 
@@ -20,4 +22,3 @@ PrimaryKey追加方法：`New DataColumn() {DataTable名.Columns.Item("主キー
 取得したいデータを一発で抽出: `DataTable名.Rows.Find("取得する主キーの値").Item("取得する列名").ToString`
 
 参考：http://zawanii.com/uipath-datatable-primarykey/
-
