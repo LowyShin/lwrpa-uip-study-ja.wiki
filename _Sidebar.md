@@ -13,3 +13,4 @@
   * [[MySQLConnector]]
   * [[IMAP]]
   * [[Type into]]
+  * [[Outlook MailMessage]]
