@@ -14,3 +14,4 @@
   * [[IMAP]]
   * [[Type into]]
   * [[Outlook MailMessage]]
+  * [[String]]
