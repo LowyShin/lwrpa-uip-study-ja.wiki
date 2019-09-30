@@ -16,3 +16,4 @@
   * [[Outlook MailMessage]]
   * [[String]]
   * [[TryCatchException]]
+  * [[Sendmail]]
