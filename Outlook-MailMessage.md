@@ -91,4 +91,8 @@ Switchの条件には「""」をいれると「""」も文字として比較す�
 2. Excelに吐き出した後Excelに表示されたActivityにコメントをつける
   → このように整理をするとActivityを検索して修正することが可能(必ずActivityが検索しやすくネーミングルールを決める)
 
+## 参考
+
+* Outlook Mail to Excel
+  * https://uipath.site/use/receivemail.html
 
