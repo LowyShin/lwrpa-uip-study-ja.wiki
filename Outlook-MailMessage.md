@@ -95,4 +95,6 @@ Switchの条件には「""」をいれると「""」も文字として比較す�
 
 * Outlook Mail to Excel
   * https://uipath.site/use/receivemail.html
+* Outlook Filter
+  * https://qiita.com/irohamaru/items/1e509db36a8a2fe95929
 
