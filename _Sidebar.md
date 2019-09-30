@@ -15,3 +15,4 @@
   * [[Type into]]
   * [[Outlook MailMessage]]
   * [[String]]
+  * [[TryCatchException]]
