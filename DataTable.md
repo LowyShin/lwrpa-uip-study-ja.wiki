@@ -17,7 +17,9 @@ http://zawanii.com/uipath-datatable-rows-count/
 
 検索をするときPrimary Keyを設定するとより早く検索ができます。
 
-PrimaryKey追加方法：`New DataColumn() {DataTable名.Columns.Item("主キーに設定する列名")}`
+* PrimaryKey追加方法
+  * Assign Activity追加
+  * `DataTable名.PrimaryKey = New DataColumn() {DataTable名.Columns.Item("主キーに設定する列名")}`
 
 取得したいデータを一発で抽出: `DataTable名.Rows.Find("取得する主キーの値").Item("取得する列名").ToString`
 
