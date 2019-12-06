@@ -1,4 +1,7 @@
 ```vba
+datetime.Parse("2019-11-30").AddDays(1).toString("yyyy-MM-dd")
+2019-12-01
+
 today.toString(“yyyy/MM/dd”)
 2019/02/04
 
