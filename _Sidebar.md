@@ -18,6 +18,7 @@
   * [[TryCatchException]]
   * [[Sendmail]]
   * [CSVRead(文字化け対応)](CSVRead)
+  * [[VB Function]]
 
 ----
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
