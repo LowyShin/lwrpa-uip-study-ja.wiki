@@ -18,7 +18,7 @@
   * [[TryCatchException]]
   * [[Sendmail]]
   * [CSVRead(文字化け対応)](CSVRead)
-  * [[VB Function]]
+  * [VB Function](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki/VB-Function)
 
 ----
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
