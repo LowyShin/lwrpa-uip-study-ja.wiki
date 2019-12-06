@@ -19,6 +19,7 @@
   * [[Sendmail]]
   * [CSVRead(文字化け対応)](CSVRead)
 
+----
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
 
 * [git](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/git)
@@ -26,7 +27,7 @@
 * [Python](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Python)
 * [ORACLE](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLE)
   * [ORACLETuning](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/ORACLETuning)
-  * [[TableSpaceManagement]]
+  * [TableSpaceManagement](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/TableSpaceManagement)
 * [SQL Server](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/SQL-Server)
 * [MySQL](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/MySQL)
 * [Shell](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Shell)
@@ -44,3 +45,4 @@
 
 * [giip docs](https://github.com/LowyShin/giip)
 * [giip website](https://giipasp.azurewebsites.net)
+
