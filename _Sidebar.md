@@ -19,6 +19,7 @@
   * [[Sendmail]]
   * [CSVRead(文字化け対応)](CSVRead)
   * [VB Function](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki/VB-Function)
+  * [Excel](ExcelApplicationScope)
 
 ----
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
