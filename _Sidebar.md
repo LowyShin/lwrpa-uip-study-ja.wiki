@@ -8,6 +8,7 @@
   * [[DataTable]]
 * [[Tips]]
   * [[フロー図]]
+  * [HttpRequest](HttpRequest)
   * [[SSH Connector]]
   * [[GoogleSpreadSheet]]
   * [[MySQLConnector]]
