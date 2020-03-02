@@ -21,6 +21,7 @@
   * [CSVRead(文字化け対応)](CSVRead)
   * [VB Function](https://github.com/LowyShin/lwrpa-uip-study-ja/wiki/VB-Function)
   * [Excel](ExcelApplicationScope)
+  * [Get Current Directory](GetCurrentDirectory)
 
 ----
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
