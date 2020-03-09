@@ -6,6 +6,8 @@
   * [[Recorder]]
   * [[Selector]]
   * [[DataTable]]
+* Methods
+  * [Datetime](DataTime)
 * [[Tips]]
   * [[フロー図]]
   * [HttpRequest](HttpRequest)
