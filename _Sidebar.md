@@ -8,6 +8,7 @@
   * [[DataTable]]
 * Methods
   * [Datetime](DataTime)
+  * [Try-Catch-Exception](TryCatch)
 * [[Tips]]
   * [[フロー図]]
   * [HttpRequest](HttpRequest)
