@@ -8,6 +8,7 @@
   * [[DataTable]]
 * Methods
   * [Datetime](DataTime)
+  * [UrlEncode](UrlEncode)
 * [[Tips]]
   * [[フロー図]]
   * [HttpRequest](HttpRequest)
