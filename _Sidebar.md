@@ -9,6 +9,7 @@
 * Methods
   * [Datetime](DataTime)
   * [UrlEncode](UrlEncode)
+  * [Random](Random)
 * [[Tips]]
   * [[フロー図]]
   * [HttpRequest](HttpRequest)
