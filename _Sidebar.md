@@ -10,6 +10,7 @@
   * [Datetime](DataTime)
   * [UrlEncode](UrlEncode)
   * [Random](Random)
+  * [isNumeric](isNumeric)
 * [[Tips]]
   * [[フロー図]]
   * [HttpRequest](HttpRequest)
