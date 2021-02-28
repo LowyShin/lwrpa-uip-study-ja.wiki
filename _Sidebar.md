@@ -13,6 +13,7 @@
   * [isNumeric](isNumeric)
 * [[Tips]]
   * [[フロー図]]
+  * [GetPDFText](GetPDFText)
   * [HttpRequest](HttpRequest)
   * [[SSH Connector]]
   * [[GoogleSpreadSheet]]
