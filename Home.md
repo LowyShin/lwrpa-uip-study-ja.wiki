@@ -9,6 +9,10 @@ UiPathはMicrosoft社のWorkflow foundationから提供した機能を利用し�
 
 図面までそっくりでしょう？
 なので問題が起きたら.NetFrameworkの問題の可能性も高いためUiPathだけのサポートでは足りない可能性がございます。この場合にはMSDNのWorkflow Foundationの文書をご参考ください。
+ちなみに同じWWFをベースに作った様々なプロダクトが世の中に出てます。
+
+* Akabot(https://akabot.com/)
+  * Documentation : https://akabot.com/wp-content/uploads/guide/en/en%20akabot%20guideline%20studio.pdf
 
 UiPathはMSに依存性が高いため(MS社がサポートしてくれない限り)MacとかLinuxではご利用できません。
 しかしWindowsだけでも十分業務用としては使えるため特に問題はないかと思います。
