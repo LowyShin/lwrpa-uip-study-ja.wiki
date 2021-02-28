@@ -14,6 +14,7 @@
 * [[Tips]]
   * [[フロー図]]
   * [GetPDFText](GetPDFText)
+  * [OCR](OCR)
   * [HttpRequest](HttpRequest)
   * [[SSH Connector]]
   * [[GoogleSpreadSheet]]
