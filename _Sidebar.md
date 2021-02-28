@@ -14,7 +14,7 @@
 * [[Tips]]
   * [[フロー図]]
   * [GetPDFText](GetPDFText)
-  * [OCR](OCR)
+  * [OCR](https://talklowy-jp.blogspot.com/2021/02/ocr-uipath.html)
   * [HttpRequest](HttpRequest)
   * [[SSH Connector]]
   * [[GoogleSpreadSheet]]
