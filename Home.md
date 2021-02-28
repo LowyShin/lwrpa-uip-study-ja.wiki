@@ -61,3 +61,6 @@ node.jsもプロジェクトルートのjsonに使うパッケージが定義さ
 
 * https://www.uipath.com/platform-trial
   * Choose free trial, and register, then you can download on left menu
+
+### Original page
+* https://github.com/LowyShin/lwrpa-uip-study-ja/wiki
