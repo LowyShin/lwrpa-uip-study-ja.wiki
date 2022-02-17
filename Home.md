@@ -23,6 +23,12 @@ UiPathはMSに依存性が高いため(MS社がサポートしてくれない限
 
 Community Editionは無料なので何台でもインストールできます。SaaSで提供しているOrchestratorを利用すると遠隔でRobotを管理することができますが、2台まで無料で管理できます。
 
+## Orchestrator
+
+https://www.uipath.com/ja/solutions/orchestrator
+
+![Comparision of Orchestrator and single ](https://www.uipath.com/hubfs/ja/web/orchestrator_manga/img/img12.png)
+
 ## UiPath Academy
 
 UiPathを最初に入門するにはUiPathアカデミーというサイトをお薦めします。
