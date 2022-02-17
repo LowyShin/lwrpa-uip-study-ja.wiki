@@ -29,6 +29,8 @@ https://www.uipath.com/ja/solutions/orchestrator
 
 ![Comparision of Orchestrator and single ](https://www.uipath.com/hubfs/ja/web/orchestrator_manga/img/img12.png)
 
+* UiPath Orchestratorは約500～1000万円程が必要だが、giip(https://giipasp.azurewebsites.net)では無料でUiPathのOrchestratorなしで中央管理が可能
+
 ## UiPath Academy
 
 UiPathを最初に入門するにはUiPathアカデミーというサイトをお薦めします。
