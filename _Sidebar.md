@@ -30,7 +30,7 @@
   * [Excel](ExcelApplicationScope)
   * [Get Current Directory](GetCurrentDirectory)
   * [JSON](ControlJSON)
-  * [IE](https://github.com/LowyShin/lwrpa-uip-study-ja/blob/master/docs/IE/README.md)
+  * [IE(Internet Explorer)](https://github.com/LowyShin/lwrpa-uip-study-ja/blob/master/docs/IE/README.md)
 
 ----
 [Translate this page?](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&rurl=translate.google.com&sl=auto&sp=nmt4&tl=ja&u=https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki&usg=ALkJrhgmYJ2j5I5KtTO5ROlKUAYf8bQMcw)
