@@ -1,3 +1,14 @@
+## 広告
+
+RPAは開発より運用ができなくて止まっているケースが多いです！
+
+RPAを始めようとしている方から維持費用の悩みがあるRPAの全ての悩みを解決致します！
+
+https://www.lancers.jp/profile/lowyshin/plan/187404
+
+お問い合わせは「lowyshin@shinsema.jp」まで。
+
+
 ## Introduce UiPath
 
 * https://www.youtube.com/watch?v=lgiChrgzzoU
