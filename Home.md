@@ -11,6 +11,8 @@ https://www.lancers.jp/profile/lowyshin/plan/187404
 
 ## Introduce UiPath
 
+* [UiPath勉強会資料](https://docs.google.com/presentation/d/1xI6FmN3d5Me87Bw7cb8LAsCVeNgebsWDF7gPcBSsx5s/edit?usp=sharing)
+
 * https://www.youtube.com/watch?v=lgiChrgzzoU
 
 UiPathはMicrosoft社のWorkflow foundationから提供した機能を利用して作ったRPAツールです。
