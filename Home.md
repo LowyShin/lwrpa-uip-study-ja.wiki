@@ -11,6 +11,15 @@ https://www.lancers.jp/profile/lowyshin/plan/187404
 
 ## Introduce UiPath
 
+UiPathはMicrosoftが作ったWWF(Windows Workflow Foundation)のオープンソースをベースに作ったRPA(Robotic Process Automation)ツールの一つです。
+なのでAkabotみたいに同じエンジンのツールは交換性が高くMicrosoft社からのサポートがあるため安定性が保証されているので世界１のRPAツールなりました。
+
+その中でUiPathが最初に500億円以上の投資を受けて世界100国以上に展開し、日本では様々な大手企業の欠かせない運用ツールになってます。
+
+N社の場合は150万時間以上の人の作業をUiPathロボットが搭載されている64台のパソコンで行い3000人の人件費の削減ができたのでこの影響力は日々大きくなっています。
+VB(VisualBasic)とC#言語をサポートしているのでExcel VBAまたはMacroが作れる人はすぐUiPathが使えるほど接近性がよくWindows OSに特化したのでOS側からパソコンをコントロールできるためRPAツールの中で一番強力ではないかと思います。
+
+
 * [UiPath勉強会資料](https://docs.google.com/presentation/d/1xI6FmN3d5Me87Bw7cb8LAsCVeNgebsWDF7gPcBSsx5s/edit?usp=sharing)
 
 * https://www.youtube.com/watch?v=lgiChrgzzoU
