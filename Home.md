@@ -6,8 +6,7 @@ RPAを始めようとしている方から維持費用の悩みがあるRPAの�
 
 https://www.lancers.jp/profile/lowyshin/plan/187404
 
-お問い合わせは「lowyshin@shinsema.jp」まで。
-
+お問い合わせは「lowyshin.giip@gmail.com」まで。
 
 ## Introduce UiPath
 
@@ -44,6 +43,19 @@ UiPathはMSに依存性が高いため(MS社がサポートしてくれない限
 ## License
 
 Community Editionは無料なので何台でもインストールできます。SaaSで提供しているOrchestratorを利用すると遠隔でRobotを管理することができますが、2台まで無料で管理できます。
+
+## UiPath Studio vs. Studio X
+
+UiPath Studio Xは開発経験がない人が自動化を簡単にするためのツールなので複雑な機能が入ってない代わりに簡単にRPAが作成できるツールです。
+
+なので、Studio で作成した xaml は、StudioX で開くことはできません。 
+
+StudioX で作成した xaml は、Studio で開くことができますが、編集することはお勧めしません。 
+
+編集してしまうと、その xaml が StudioX で開かなくなるリスクがあります。
+
+UiPath Studioはinvokeを使った他のxamlファイルを読込む機能などがありアプリケーション開発が慣れている人はモジュール化しやすいです。
+逆にStudio Xはinvoke機能が使えません。
 
 ## Orchestrator
 
